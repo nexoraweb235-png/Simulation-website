@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form RFQ Penawaran Proyek — UD Ria Putra Jaya</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2537',
+        'on-primary': '#FFFFFF',
+        'primary-dark': '#061D2F',
+        'primary-soft': '#1D3245',
+        'primary-tint': '#E8F2FF',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F2537',
+        'surface-muted': '#F4F6F8',
+        'on-surface-muted': '#191C1E',
+        'on-surface-variant': '#43474C',
+        'outline': '#C4C7C9',
+        'outline-subtle': '#E0E3E5',
+        'accent': '#E85D04',
+        'on-accent': '#0F2436',
+        'accent-tint': '#FFEDE7',
+        'accent-text': '#A33E00',
+        'whatsapp': '#16A34A',
+        'on-whatsapp': '#002109',
+        'whatsapp-hover': '#008A3B',
+        'whatsapp-tint': '#C5FFC8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header / Navbar (Shell Parity) -->
+    <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-primary-soft">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../landing-page/UDRiaPutraJaya.html" class="flex items-center gap-gutter-sm min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+          <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-sm bg-accent text-on-accent flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md sm:text-title-lg" aria-hidden="true">domain</span>
+          </span>
+          <span class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-on-primary tracking-tight" data-design-text-token="title-md">UD RIA PUTRA JAYA</span>
+            <span class="font-body text-label-sm text-primary-tint hidden sm:inline" data-design-text-token="label-sm">Distributor Besi &amp; Baja Konstruksi</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../katalog-lengkap/KatalogMaterialLengkap.html" class="font-body text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Katalog</a>
+          <a href="../landing-page/UDRiaPutraJaya.html#keunggulan" class="font-body text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Keunggulan</a>
+          <a href="../lokasi-kontak/DetailLokasiKontak.html" class="font-body text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Lokasi &amp; Jam Buka</a>
+          <a href="../rfq-penawaran/FormRFQPenawaran.html" aria-current="page" class="font-body text-label-lg text-on-primary border-b-2 border-accent pb-gutter-xs transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Penawaran</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#rfq-proyek-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm bg-whatsapp text-on-whatsapp hover:bg-whatsapp-hover font-body px-gutter-sm sm:px-gutter-md py-gutter-sm rounded transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-title-md hidden sm:inline" aria-hidden="true">chat</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Cek Stok WA</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-primary-soft bg-primary-dark text-on-primary hover:bg-primary-soft transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Navigasi seluler" class="hidden lg:hidden bg-primary-dark border-t border-primary-soft px-page-margin py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../katalog-lengkap/KatalogMaterialLengkap.html" class="font-body text-label-lg text-on-primary py-gutter-xs hover:text-accent" data-design-text-token="label-lg">Katalog</a>
+          <a href="../landing-page/UDRiaPutraJaya.html#keunggulan" class="font-body text-label-lg text-on-primary py-gutter-xs hover:text-accent" data-design-text-token="label-lg">Keunggulan</a>
+          <a href="../lokasi-kontak/DetailLokasiKontak.html" class="font-body text-label-lg text-on-primary py-gutter-xs hover:text-accent" data-design-text-token="label-lg">Lokasi &amp; Jam Buka</a>
+          <a href="../rfq-penawaran/FormRFQPenawaran.html" aria-current="page" class="font-body text-label-lg text-accent py-gutter-xs" data-design-text-token="label-lg">Penawaran</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 bg-surface-muted py-section-sm lg:py-section-lg">
+      <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column: RFQ Form -->
+        <div class="lg:col-span-8 bg-surface border border-outline-subtle rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-xs bg-primary-tint text-primary px-gutter-md py-gutter-xs rounded-full border border-outline-subtle">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified_user</span>
+              <span class="font-body text-label-md" data-design-text-token="label-md">Halaman Simulasi Profil Resmi (HTTPS Aman)</span>
+            </span>
+
+            <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Form RFQ Penawaran Proyek
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Lengkapi data pengadaan material di bawah ini untuk mendapatkan estimasi harga grosir, konfirmasi stok gudang, dan jadwal armada kirim ke lokasi proyek Anda.
+            </p>
+          </div>
+
+          <form id="rfq-proyek-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md" onsubmit="handleProjectRFQSubmit(event)">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Nama Lengkap / PIC</span>
+              <input id="proyek-nama" type="text" required placeholder="Contoh: Made Wijaya" class="w-full rounded-sm border border-outline bg-surface text-on-surface placeholder:text-on-surface-variant font-body text-body-md px-gutter-md py-gutter-sm focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Nomor WhatsApp Aktif</span>
+              <input id="proyek-wa" type="tel" inputmode="numeric" required placeholder="Contoh: 0812-3456-7890" class="w-full rounded-sm border border-outline bg-surface text-on-surface placeholder:text-on-surface-variant font-body text-body-md px-gutter-md py-gutter-sm focus:border-primary focus:ring-1 focus:ring-primary tabular-nums">
+            </label>
+
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Nama Perusahaan / Proyek</span>
+              <input id="proyek-perusahaan" type="text" required placeholder="Contoh: PT Karya Konstruksi Bali" class="w-full rounded-sm border border-outline bg-surface text-on-surface placeholder:text-on-surface-variant font-body text-body-md px-gutter-md py-gutter-sm focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <!-- COMPONENT: input-field-select -->
+            <label data-component-id="input-field-select" data-component-type="input-field" data-component-variant="select" class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Kategori Utama Material</span>
+              <select id="proyek-kategori" class="w-full rounded-sm border border-outline bg-surface text-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="Besi Beton Polos &amp; Ulir">Besi Beton Polos &amp; Ulir</option>
+                <option value="Baja WF, H-Beam &amp; Kanal C / CNP">Baja WF, H-Beam &amp; Kanal C / CNP</option>
+                <option value="Plat Besi &amp; Hollow Konstruksi">Plat Besi &amp; Hollow Konstruksi</option>
+                <option value="Semen &amp; Material Bangunan Proyek">Semen &amp; Material Bangunan Proyek</option>
+                <option value="Campuran / Paket BOQ Proyek">Campuran / Paket BOQ Proyek</option>
+              </select>
+            </label>
+
+            <!-- COMPONENT: input-field-textarea -->
+            <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="textarea" class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Daftar Kebutuhan Material &amp; Volume</span>
+              <textarea id="proyek-material" rows="4" required placeholder="Contoh:
+- Besi Beton Ulir D13 (12m): 250 batang
+- Besi Polos Ø10 (12m): 300 batang
+- Baja WF 200x100 (12m): 14 batang" class="w-full rounded-sm border border-outline bg-surface text-on-surface placeholder:text-on-surface-variant font-body text-body-md px-gutter-md py-gutter-sm focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+            </label>
+
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">Lokasi Pengiriman Proyek</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="absolute left-3 text-on-surface-variant pointer-events-none flex items-center">
+                  <span class="material-symbols-outlined text-title-lg">location_on</span>
+                </span>
+                <input id="proyek-lokasi" type="text" required placeholder="Contoh: Jl. Pantai Berawa, Tibubeneng, Kuta Utara, Badung" class="w-full rounded-sm border border-outline bg-surface text-on-surface placeholder:text-on-surface-variant font-body text-body-md pl-10 pr-gutter-md py-gutter-sm focus:border-primary focus:ring-1 focus:ring-primary">
+              </div>
+            </label>
+
+            <div class="md:col-span-2 pt-gutter-sm flex flex-col gap-gutter-md">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-whatsapp text-on-whatsapp hover:bg-whatsapp-hover font-body px-gutter-lg py-gutter-md rounded transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Kirim Permintaan Penawaran ke WhatsApp</span>
+              </button>
+
+              <div id="proyek-feedback" class="hidden bg-whatsapp-tint text-on-whatsapp border border-whatsapp rounded-sm p-gutter-md font-body text-body-sm" role="status">
+                <span id="proyek-feedback-text" class="font-body text-body-sm" data-design-text-token="body-sm"></span>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Column: Procurement Summary & Guidelines -->
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+          <div class="bg-primary text-on-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Alur Penawaran Proyek</h2>
+            <ol class="flex flex-col gap-gutter-md">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-lg shrink-0" aria-hidden="true">fact_check</span>
+                <span class="font-body text-body-sm text-primary-tint" data-design-text-token="body-sm">Tim penjualan memverifikasi stok fisik di gudang Muding Mundeh.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-lg shrink-0" aria-hidden="true">request_quote</span>
+                <span class="font-body text-body-sm text-primary-tint" data-design-text-token="body-sm">Penawaran harga grosir atau borongan dikirimkan beserta estimasi ongkos kirim.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-accent text-title-lg shrink-0" aria-hidden="true">local_shipping</span>
+                <span class="font-body text-body-sm text-primary-tint" data-design-text-token="body-sm">Armada pengiriman dijadwalkan sesuai kebutuhan proyek Anda di Badung &amp; Bali.</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="bg-surface border border-outline-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Jam Layanan Penawaran</h3>
+            <p class="font-headline text-title-md text-accent-text tabular-nums" data-design-text-token="title-md">Senin–Sabtu, 08.00–16.00</p>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Permintaan yang masuk di luar jam kerja akan diproses pada hari kerja berikutnya pukul 08.00 WITA.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-primary text-on-primary border-t border-primary-soft py-section-sm">
+      <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">UD Ria Putra Jaya</span>
+          <p class="font-body text-body-sm text-primary-tint text-pretty" data-design-text-token="body-sm">
+            Distributor besi beton, baja konstruksi, dan bahan bangunan proyek untuk wilayah Kuta Utara, Badung, dan Bali.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Alamat &amp; Jam Buka</span>
+          <p class="font-body text-body-sm text-primary-tint tabular-nums" data-design-text-token="body-sm">
+            Jl. Muding Mundeh No.1, Kerobokan Kaja, Kec. Kuta Utara, Kabupaten Badung, Bali 80117
+          </p>
+          <p class="font-body text-label-md text-on-primary tabular-nums" data-design-text-token="label-md">
+            Senin–Sabtu, 08.00–16.00
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Keterangan Simulasi</span>
+          <p class="font-body text-body-sm text-primary-tint text-pretty" data-design-text-token="body-sm">
+            Halaman Simulasi Profil Resmi (HTTPS Aman). Disusun sebagai simulasi profil bisnis B2B untuk kebutuhan katalog material dan pengajuan penawaran proyek.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+
+    function handleProjectRFQSubmit(event) {
+      event.preventDefault();
+      var nama = document.getElementById('proyek-nama').value.trim();
+      var wa = document.getElementById('proyek-wa').value.trim();
+      var perusahaan = document.getElementById('proyek-perusahaan').value.trim();
+      var kategori = document.getElementById('proyek-kategori').value;
+      var material = document.getElementById('proyek-material').value.trim();
+      var lokasi = document.getElementById('proyek-lokasi').value.trim();
+
+      var feedback = document.getElementById('proyek-feedback');
+      var feedbackText = document.getElementById('proyek-feedback-text');
+      if (feedback && feedbackText) {
+        feedbackText.textContent =
+          'Draft RFQ WhatsApp siap dikirim: PIC ' + nama + ' (' + wa + ') — ' + perusahaan +
+          ' | Kategori: ' + kategori + ' | Rincian: ' + material + ' | Lokasi: ' + lokasi + '.';
+        feedback.classList.remove('hidden');
+      }
+    }
+  </script>
+
+
+</body></html>
